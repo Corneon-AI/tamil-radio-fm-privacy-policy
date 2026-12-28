@@ -110,7 +110,8 @@
       </div>
       <div class="nav">
         <a href="./index.html">Home</a>
-        <a href="./support.html">Support</a>
+        <a href="./stations.html">Stations</a>
+<a href="./support.html">Support</a>
       </div>
     </div>
 
@@ -119,18 +120,19 @@
         <div class="badge"><span class="dot"></span> Privacy Policy</div>
 
         <h1 style="margin-top:12px;">Alai · Privacy Policy</h1>
-        <p class="muted">Last updated: 2026-10-29</p>
+        <p class="muted">Last updated: 2026-12-28</p>
 
         <p>
           <b>Alai</b> (அலை, formerly <b>RadioTamil – Live Tamil FM</b>) is a Tamil radio and podcast app for
-          Android phones, Android Auto and Android Automotive, published by <b>Corneon AI</b>.
+          Android phones and tablets, Android Auto, Android Automotive, Android TV and Wear OS watches, published by <b>Corneon AI</b>.
           This policy explains what information the app uses, why, who it is shared with, and your choices.
         </p>
 
         <h2>1) Summary</h2>
         <ul>
-          <li>We do not ask for your name, email, phone number, contacts or precise (GPS) location.</li>
-          <li>Your favourites, history, recordings, downloads and alarms stay <b>on your device</b>.</li>
+          <li>Alai works without an account. If you choose to sign in with Google, we store your sign-in and your favourites so your other devices can show them. You can delete the account at any time.</li>
+<li>We do not ask for your phone number, contacts or precise (GPS) location.</li>
+          <li>Your history, recordings, downloads and alarms stay <b>on your device</b>, and so do your favourites unless you sign in.</li>
           <li>We use Google services for analytics, crash reports, notifications, ads and purchases.</li>
           <li>We estimate your <b>country/city from your IP address</b> to suggest nearby stations.</li>
           <li>We do not sell your personal data.</li>
@@ -142,9 +144,10 @@
             sends a request to <b>ipwho.is</b> (or <b>ipapi.co</b> as a fallback), which return an approximate country,
             region and city for your IP address. We do not use GPS and do not store this on our servers.</li>
           <li><b>App activity and diagnostics</b> (Firebase Analytics, Crashlytics, Performance Monitoring): screens
-            opened, features used, stations played, crash logs, device model, Android version and app version.</li>
+            opened, features used, stations played and added to favourites, crash logs, device model, Android version and app version.</li>
           <li><b>Advertising ID</b> (Google AdMob), used to show and measure ads to listeners without Premium.</li>
-          <li><b>Notification token</b> (Firebase Cloud Messaging), if you allow notifications.</li>
+          <li><b>Alai account, only if you sign in:</b> your name, email address and account number from Google Sign-In; your favourite stations with the time of each change; the name and type of each TV or car you connect and when it was last used; and, if you link Premium, the Google Play purchase code that proves it.</li>
+<li><b>Notification token</b> (Firebase Cloud Messaging), if you allow notifications.</li>
           <li><b>Purchase status.</b> Alai Premium is bought through <b>Google Play</b>. We receive whether you have an
             active purchase; we never receive your card or payment details.</li>
           <li><b>App settings from our servers</b> (Firebase Remote Config), for example feature switches and limits.</li>
@@ -152,21 +155,26 @@
 
         <h2>3) Information kept only on your device</h2>
         <ul>
-          <li>Favourites, recently played stations, song history and recent searches.</li>
-          <li>Recordings you make of a stream, podcast episodes you download, alarms and sleep timers.</li>
+          <li>Recently played stations, song history and recent searches.</li>
+<li>Favourites, unless you sign in. If you sign in, they are also saved in your account.</li>
+          <li>Recordings made with an earlier version (Alai no longer records), podcast episodes you download, alarms and sleep timers.</li>
           <li>Your theme, accent colour and language.</li>
         </ul>
-        <p>These are not uploaded by Alai. They are removed when you delete them in the app, clear the app's
+        <p>Apart from the favourites of a signed-in listener, these are not uploaded by Alai. They are removed when you delete them in the app, clear the app's
           storage, or uninstall it.</p>
 
-        <h2>4) Services that receive requests from the app</h2>
+        <p><b>Your watch.</b> If you use Alai on a Wear OS watch, the phone app sends your favourites, your first name and whether you have Premium to your own watch, through Google's service for paired watches. Hearts you set on the watch come back to the phone the same way. You do not sign in on the watch.</p>
+
+<h2>4) Services that receive requests from the app</h2>
         <ul>
-          <li><b>Radio stations</b>: audio is streamed directly from each station's own server, which sees your IP address.</li>
-          <li><b>Radio Browser</b> (radio-browser.info): the public station directory.</li>
+          <li><b>Radio stations</b>: audio is streamed directly from each station's own server, which sees your IP address, and its logo is loaded from the address the directory gives. The stations are not ours: see <a class="link" href="./stations.html">About the stations</a>.</li>
+          <li><b>Radio Browser</b> (radio-browser.info): the public station directory, run by a community and not by us. It receives requests for station lists, and is told which station you start, so that it can count plays; it sees your IP address each time.</li>
           <li><b>Apple iTunes Search API</b>: cover art for the song playing, and podcast search. The artist and title
             being played may be sent to look up artwork.</li>
           <li><b>ipwho.is / ipapi.co</b>: approximate location from IP (see section 2).</li>
-          <li><b>Google</b>: Firebase (Analytics, Crashlytics, Performance, Cloud Messaging, Remote Config,
+          <li><b>Google Firebase Authentication and a Google database in the European Union</b>: your sign-in and favourites, if you sign in.</li>
+<li><b>Cloudflare</b> runs alai.corneon.ai for us: it connects TVs and cars, checks Premium with Google Play and handles account deletion.</li>
+<li><b>Google</b>: Firebase (Analytics, Crashlytics, Performance, Cloud Messaging, Remote Config,
             Installations), AdMob and its consent tool (UMP), and Google Play Billing.</li>
           <li><b>Chromecast / Google Cast</b>: if you cast, the app looks for devices on your local network.</li>
         </ul>
@@ -194,7 +202,8 @@
           <li>To play stations and podcasts, and suggest stations near you.</li>
           <li>To find and fix crashes and improve speed and reliability.</li>
           <li>To understand which features are used, so we can improve them.</li>
-          <li>To show ads to listeners without Premium, and to provide Premium to those who buy it.</li>
+          <li>To show the same favourites on your phone, TV, car and watch when you sign in.</li>
+<li>To show ads to listeners without Premium, and to provide Premium to those who buy it.</li>
         </ul>
 
         <h2>8) Sharing</h2>
@@ -204,6 +213,7 @@
         <h2>9) Retention</h2>
         <p>Analytics, crash and performance data are kept by Google under the retention settings of our Firebase
           project and Google's own policies. We keep no separate copy on our servers.</p>
+<p>Account information is kept until you delete the account. Connection codes expire within minutes. After deletion only the account number is kept, so that nothing can be written to that account again.</p>
 
         <h2>10) Your choices</h2>
         <ul>
@@ -211,7 +221,9 @@
           <li>Change ad consent in <b>Settings › Privacy choices</b> (where shown), and reset or delete your Advertising ID
             in your phone's Google settings.</li>
           <li>Delete favourites, history, recordings and downloads in the app, or clear the app's storage.</li>
-          <li>Ask us to delete analytics data linked to your app installation: email us (section 13).</li>
+          <li>Disconnect a TV or car, or sign out, in <b>Settings › Account</b>. After signing out, your favourites stay on the phone.</li>
+<li>Delete your account in <b>Settings › Account › Delete account</b>, or without the app at <a class="link" href="https://alai.corneon.ai/delete-account">alai.corneon.ai/delete-account</a>. This removes your sign-in, saved favourites, connected devices and the link to your purchase. The purchase itself stays in your Google Play account; cancel a subscription there.</li>
+<li>Ask us to delete analytics data linked to your app installation: email us (section 13).</li>
         </ul>
 
         <h2>11) Children</h2>
@@ -224,7 +236,7 @@
         <h2>13) Contact</h2>
         <p>
           Corneon AI · Questions or requests:
-          <a class="link" href="mailto:psgtech.mohan@gmail.com">psgtech.mohan@gmail.com</a>
+          <a class="link" href="mailto:support@corneon.ai">support@corneon.ai</a>
         </p>
 
         <div class="footer">
